@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>校园羽毛球俱乐部 | Campus Badminton Club</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 顶部导航 -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">羽你同行</a>
+      <nav class="nav-links">
+        <a href="#home">首页</a>
+        <a href="#about">关于我们</a>
+        <a href="#activities">活动亮点</a>
+        <a href="#join">加入我们</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero 首屏 -->
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <h1>校园羽毛球俱乐部</h1>
+      <p>挥拍青春，扣杀烦恼 —— 无论你是零基础新手还是校队高手，这里都有属于你的球场。</p>
+      <a href="#join" class="btn btn-primary">立即报名</a>
+    </div>
+  </section>
+
+  <!-- 关于我们 -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">关于我们</h2>
+      <p class="lead">校园羽毛球俱乐部成立于 2019 年，是校内最受欢迎的体育类社团之一。我们每周固定组织训练，定期举办友谊赛与新手教学营，致力于让更多同学爱上羽毛球。</p>
+      <div class="stats">
+        <div class="stat"><span class="num">200+</span><span class="label">注册会员</span></div>
+        <div class="stat"><span class="num">50+</span><span class="label">年度活动</span></div>
+        <div class="stat"><span class="num">8</span><span class="label">合作院校</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 活动亮点 -->
+  <section id="activities" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">活动亮点</h2>
+      <div class="cards">
+        <article class="card"><h3>每周训练</h3><p>固定场地、专业陪练，系统提升正手高远球、杀球与步伐。</p></article>
+        <article class="card"><h3>月度友谊赛</h3><p>单双打循环积分赛，以赛代练，优胜者可获得俱乐部纪念品。</p></article>
+        <article class="card"><h3>新手教学营</h3><p>零基础友好，握拍、发球、规则从零带教，两周就能上场对拉。</p></article>
+        <article class="card"><h3>社团联谊</h3><p>与兄弟院校羽毛球社联合举办交流赛，结识更多球友。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 报名表单 -->
+  <section id="join" class="section">
+    <div class="container form-wrap">
+      <h2 class="section-title">加入我们</h2>
+      <p class="lead">填写下方表单，我们会在 3 个工作日内通过短信与你联系。</p>
+      <form id="joinForm" novalidate>
+        <div class="form-row"><label for="name">姓名 <span class="req">*</span></label><input type="text" id="name" name="name" placeholder="请输入你的姓名" /></div>
+        <div class="form-row"><label for="studentId">学号 <span class="req">*</span></label><input type="text" id="studentId" name="studentId" placeholder="请输入你的学号" /></div>
+        <div class="form-row"><label for="phone">手机号</label><input type="tel" id="phone" name="phone" placeholder="用于接收活动通知" /></div>
+        <div class="form-row"><label for="level">羽毛球水平</label>
+          <select id="level" name="level"><option value="beginner">零基础 / 新手</option><option value="intermediate">会打 / 中级</option><option value="advanced">校队 / 高手</option></select>
+        </div>
+        <div class="form-row"><label for="message">留言</label><textarea id="message" name="message" rows="3" placeholder="想对我们说的话（选填）"></textarea></div>
+        <button type="submit" class="btn btn-primary">提交报名</button>
+        <p id="formMsg" class="form-msg" role="alert"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container"><p>(c) <span id="year"></span> 校园羽毛球俱乐部 · Senior Capstone Project</p></div>
+  </footer>
+
+  <!-- 交互层 -->
+  <script src="app.js"></script>
+</body>
+</html>
