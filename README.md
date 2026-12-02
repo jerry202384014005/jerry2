@@ -1,25 +1,16 @@
-# 羽毛球用品清单
+Campus Badminton Club Website
+A simple single-page website for the university badminton club. Built with HTML, CSS, and JavaScript.
 
-作者：马晨鑫（Jerry）
-版本：V0.1
+Features
+Club introduction and activity highlights
+Online recruitment form
+Responsive layout for mobile and desktop
+️ Tech Stack
+Tech	Use
+HTML5	Page structure
+CSS3	Styling and layout
+JavaScript	Form interaction
+Run
+Open index.html in a browser. No build step required.
 
-## 运行方式
-
-打开命令行，进入本文件夹，输入：
-
-```
-python index.py
-```
-
-## 程序做什么
-
-- 打印"我的羽毛球用品清单"
-- 用列表存 3 支球拍品牌
-- 用 for 循环把球拍一个个打印出来
-- 用 if 判断球拍够不够
-
-## 说明
-
-本程序使用了 AI 工具辅助编写。
-
-> （注：部分内容由豆包 AI 生成）
+Structure
